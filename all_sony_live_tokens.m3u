@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_HD.png",SONY HD
-https://dishmt.slivcdn.com/hls/live/2011671/SETHD/hdntl=exp=1797665405~acl=%2f*~id=23164058346727393630977489120165~data=hdntl~hmac=5efa025fb2d5ad2da95ee722e150b5f5d981e7dfd3aa1104a2a7bd894d747b08/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAB9MiZrAAAAAGWxZihDaYquZZ2EaSSSxI6A0OuEX7z2UphtD2yvjvSyNeNhHqkYsvH9J6vFveIJ0+%2fXXBa0C7iH&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/hdntl=exp=1797708606~acl=%2f*~id=78109128375462675136793871426554~data=hdntl~hmac=e266157f74570cdcdae2d341d1f415017a5991cb1a59ba353f0fa523b8fc4ebe/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAA+2yZrAAAAAFb0cxNAxLzHkdRZpgJwxaIAK4GfAYqasLPdFsHD7%2fB0cSzslxgz92s34J+en6gkavOZNOjS5dO7&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png",SAB HD
 https://dishmt.slivcdn.com/hls/live/2011749/SABHD/hdntl=exp=1797708606~acl=%2f*~id=78109128375462675136793871426554~data=hdntl~hmac=e266157f74570cdcdae2d341d1f415017a5991cb1a59ba353f0fa523b8fc4ebe/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAA+2yZrAAAAAFb0cxNAxLzHkdRZpgJwxaIAK4GfAYqasLPdFsHD7%2fB0cSzslxgz92s34J+en6gkavOZNOjS5dO7&aka_media_format_type=hls
