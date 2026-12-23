@@ -1,28 +1,28 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_HD.png",SONY HD
-https://dishmt.slivcdn.com/hls/live/2011671/SETHD/hdntl=exp=1798097416~acl=%2f*~id=18943028358400804148241291005126~data=hdntl~hmac=c6441a398b3ffabc73e70c7d38721a229c1d146fe8a83b6c5fbf7f51309eec5b/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAAIyixrAAAAAMVs938TWkt+wzy64ZqfCl+aVCSMhGXjg9D23LpVqchs1Euiolil720aL8Vk7Gjweb4bpSnNoNFr&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png",SAB HD
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/hdntl=exp=1798097416~acl=%2f*~id=18943028358400804148241291005126~data=hdntl~hmac=c6441a398b3ffabc73e70c7d38721a229c1d146fe8a83b6c5fbf7f51309eec5b/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAAIyixrAAAAAMVs938TWkt+wzy64ZqfCl+aVCSMhGXjg9D23LpVqchs1Euiolil720aL8Vk7Gjweb4bpSnNoNFr&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Marathi_SD.png",SONY MARATHI
-https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/hdntl=exp=1798097416~acl=%2f*~id=18943028358400804148241291005126~data=hdntl~hmac=c6441a398b3ffabc73e70c7d38721a229c1d146fe8a83b6c5fbf7f51309eec5b/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAAIyixrAAAAAMVs938TWkt+wzy64ZqfCl+aVCSMhGXjg9D23LpVqchs1Euiolil720aL8Vk7Gjweb4bpSnNoNFr&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pal.png",SONY PAL
-https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/hdntl=exp=1798097416~acl=%2f*~id=18943028358400804148241291005126~data=hdntl~hmac=c6441a398b3ffabc73e70c7d38721a229c1d146fe8a83b6c5fbf7f51309eec5b/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAAIyixrAAAAAMVs938TWkt+wzy64ZqfCl+aVCSMhGXjg9D23LpVqchs1Euiolil720aL8Vk7Gjweb4bpSnNoNFr&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_aath.png",SONY AATH
-https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/hdntl=exp=1798097416~acl=%2f*~id=18943028358400804148241291005126~data=hdntl~hmac=c6441a398b3ffabc73e70c7d38721a229c1d146fe8a83b6c5fbf7f51309eec5b/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAAIyixrAAAAAMVs938TWkt+wzy64ZqfCl+aVCSMhGXjg9D23LpVqchs1Euiolil720aL8Vk7Gjweb4bpSnNoNFr&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Yay_Hindi.png",SONY YAY
-https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/hdntl=exp=1798097416~acl=%2f*~id=18943028358400804148241291005126~data=hdntl~hmac=c6441a398b3ffabc73e70c7d38721a229c1d146fe8a83b6c5fbf7f51309eec5b/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAAIyixrAAAAAMVs938TWkt+wzy64ZqfCl+aVCSMhGXjg9D23LpVqchs1Euiolil720aL8Vk7Gjweb4bpSnNoNFr&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_HD.png",SONY MAX HD
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/hdntl=exp=1798097416~acl=%2f*~id=18943028358400804148241291005126~data=hdntl~hmac=c6441a398b3ffabc73e70c7d38721a229c1d146fe8a83b6c5fbf7f51309eec5b/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAAIyixrAAAAAMVs938TWkt+wzy64ZqfCl+aVCSMhGXjg9D23LpVqchs1Euiolil720aL8Vk7Gjweb4bpSnNoNFr&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_SD.png",SONY MAX
-https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/hdntl=exp=1798097416~acl=%2f*~id=18943028358400804148241291005126~data=hdntl~hmac=c6441a398b3ffabc73e70c7d38721a229c1d146fe8a83b6c5fbf7f51309eec5b/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAAIyixrAAAAAMVs938TWkt+wzy64ZqfCl+aVCSMhGXjg9D23LpVqchs1Euiolil720aL8Vk7Gjweb4bpSnNoNFr&aka_media_format_type=hls
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Wah.png",SONY WAH
 https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/hdntl=exp=1798140617~acl=%2f*~id=48075685881649183232593914194841~data=hdntl~hmac=a668015fcbecfe3ae8b620720d7e1f9b2a1d216565d11713cd897605dba26ff9/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADJci1rAAAAAOwgeWIRBvt3JZhnpKwHak96hpfLeQt4uIgwEPiTGnOXHfCWzohYI7gvP5mHk+iATBECmQhcQDFK&aka_media_format_type=hls
